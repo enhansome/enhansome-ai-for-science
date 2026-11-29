@@ -18,10 +18,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-10-02T06:16:38Z",
-                "open_issues": 20,
+                "open_issues": 24,
                 "owner": "openags",
                 "repo": "paper-search-mcp",
-                "stars": 3210,
+                "stars": 3224,
                 "topics": [
                   "ai-scientist",
                   "arxiv-papers",
@@ -70,7 +70,7 @@
                 "open_issues": 7,
                 "owner": "wp-a",
                 "repo": "nature-academic-search",
-                "stars": 412,
+                "stars": 414,
                 "topics": [
                   "academic-search",
                   "agent-skills",
@@ -154,7 +154,7 @@
                 "open_issues": 0,
                 "owner": "tiptreesystems",
                 "repo": "lacuna-research-mcp",
-                "stars": 85,
+                "stars": 86,
                 "topics": [
                   "ai-agents",
                   "knowledge-graph",
@@ -168,6 +168,43 @@
                 ]
               },
               "first_seen": "2026-11-14T06:03:31.585Z"
+            },
+            {
+              "node_type": "item",
+              "title": "Paper Radar",
+              "description": "Scores every new arXiv, bioRxiv/medRxiv and PubMed paper against plain-English research interests and publishes a daily ranked reading list with HTML/CSV/JSON export and RSS feed; includes a Claude skill and a systematic-review screening mode benchmarked on 12 Cochrane reviews from CLEF TAR 2019 (47+ stars, MIT License, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Turn research interests or paper links into a ranked reading list in Claude. Retrieve public abstracts, keep reasons and sources, and export HTML/CSV/JSON/RSS. Uploadable skill; no separate model API key. CLI and scheduled Jev/Claude workflows also included.",
+                "homepage": "https://eliot5566.github.io/JEV-Paper-Radar/try/",
+                "id": 1382646102,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-28T02:41:12Z",
+                "open_issues": 12,
+                "owner": "Eliot5566",
+                "repo": "JEV-Paper-Radar",
+                "stars": 47,
+                "topics": [
+                  "anthropic",
+                  "arxiv",
+                  "biorxiv",
+                  "claude",
+                  "claude-skills",
+                  "github-actions",
+                  "jev",
+                  "literature-review",
+                  "llm",
+                  "paper-recommendation",
+                  "python",
+                  "research-tools",
+                  "rss",
+                  "system-one",
+                  "typesafe"
+                ]
+              },
+              "first_seen": "2026-11-29T07:04:46.785Z"
             },
             {
               "node_type": "item",
@@ -233,7 +270,7 @@
                 "open_issues": 24,
                 "owner": "sinaptik-ai",
                 "repo": "pandas-ai",
-                "stars": 23972,
+                "stars": 23968,
                 "topics": [
                   "ai",
                   "csv",
@@ -268,7 +305,7 @@
                 "open_issues": 27,
                 "owner": "ruc-datalab",
                 "repo": "DeepAnalyze",
-                "stars": 4850,
+                "stars": 4852,
                 "topics": [
                   "agent",
                   "agentic",
@@ -372,7 +409,7 @@
                 "open_issues": 991,
                 "owner": "HumanSignal",
                 "repo": "label-studio",
-                "stars": 28780,
+                "stars": 28781,
                 "topics": [
                   "annotation",
                   "annotation-tool",
@@ -414,7 +451,7 @@
                 "open_issues": 22,
                 "owner": "snorkel-team",
                 "repo": "snorkel",
-                "stars": 6029,
+                "stars": 6030,
                 "topics": [
                   "ai",
                   "data-augmentation",
@@ -453,7 +490,7 @@
                 "open_issues": 102,
                 "owner": "K-Dense-AI",
                 "repo": "scientific-agent-skills",
-                "stars": 58730,
+                "stars": 58865,
                 "topics": [
                   "agent-skills",
                   "ai-scientist",
@@ -492,7 +529,7 @@
                 "open_issues": 102,
                 "owner": "K-Dense-AI",
                 "repo": "scientific-agent-skills",
-                "stars": 58730,
+                "stars": 58865,
                 "topics": [
                   "agent-skills",
                   "ai-scientist",
@@ -531,7 +568,7 @@
                 "open_issues": 3,
                 "owner": "google-deepmind",
                 "repo": "science-skills",
-                "stars": 3548,
+                "stars": 3553,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -552,7 +589,7 @@
                 "open_issues": 9,
                 "owner": "aipoch",
                 "repo": "medical-research-skills",
-                "stars": 2093,
+                "stars": 2094,
                 "topics": [
                   "ai",
                   "bioinformatics",
@@ -587,7 +624,7 @@
                 "open_issues": 0,
                 "owner": "GPTomics",
                 "repo": "bioSkills",
-                "stars": 1246,
+                "stars": 1249,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -608,7 +645,7 @@
                 "open_issues": 7,
                 "owner": "jaechang-hits",
                 "repo": "SciAgent-Skills",
-                "stars": 398,
+                "stars": 399,
                 "topics": [
                   "ai-agent",
                   "bioinformatics",
@@ -726,7 +763,7 @@
                 "open_issues": 17,
                 "owner": "icip-cas",
                 "repo": "PPTAgent",
-                "stars": 5278,
+                "stars": 5279,
                 "topics": [
                   "agent",
                   "agentic-ai",
@@ -751,7 +788,7 @@
                 "id": 683734054,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-10-26T05:19:13Z",
+                "last_commit": "2026-11-28T18:22:07Z",
                 "open_issues": 16,
                 "owner": "barun-saha",
                 "repo": "slide-deck-ai",
@@ -976,7 +1013,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-12T03:01:54Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "dwzhu-pku",
                 "repo": "PaperBanana",
                 "stars": 7703,
@@ -1087,7 +1124,7 @@
                 "open_issues": 44,
                 "owner": "microsoft",
                 "repo": "flint-chart",
-                "stars": 4621,
+                "stars": 4623,
                 "topics": [
                   "ai-agents",
                   "charting-library",
@@ -1202,7 +1239,7 @@
                 "open_issues": 7,
                 "owner": "jmiao24",
                 "repo": "Paper2Agent",
-                "stars": 4103,
+                "stars": 4105,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -1232,6 +1269,54 @@
           "description": null,
           "node_type": "group",
           "title": "Automated Code Generation"
+        },
+        {
+          "children": [
+            {
+              "node_type": "item",
+              "title": "Abaqus Agent",
+              "description": "Local simulation QA, physics-contract regression, and AI-driven automation workbench for Abaqus FEA that turns engineering specs into reproducible solved models with deterministic verification gates that refuse doubtful answers instead of returning them (29+ stars, AGPL-3.0, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "AI-driven Abaqus workbench: describe a model in a spec, get a real solved one back. Every capability is backed by a check you can run on your own seat, and the gates refuse a doubtful answer instead of returning it. AGPL-3.0 + commercial licence.",
+                "homepage": "https://tomsabay.github.io/abaqus_agent/",
+                "id": 1174215233,
+                "language": "Python",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-28T18:26:12Z",
+                "open_issues": 0,
+                "owner": "Tomsabay",
+                "repo": "abaqus_agent",
+                "stars": 29,
+                "topics": [
+                  "abaqus",
+                  "agpl",
+                  "ai-agent",
+                  "cad",
+                  "cae",
+                  "claude-code",
+                  "cursor",
+                  "engineering-simulation",
+                  "fea",
+                  "finite-element-analysis",
+                  "llm-agent",
+                  "mcp",
+                  "mcp-server",
+                  "mechanical-engineering",
+                  "odb",
+                  "python",
+                  "regression-testing",
+                  "simulation-devops",
+                  "step"
+                ]
+              },
+              "first_seen": "2026-11-29T07:04:46.785Z"
+            }
+          ],
+          "description": null,
+          "node_type": "group",
+          "title": "Experiment Automation"
         }
       ],
       "title": "🔄 Paper-to-Code & Reproducibility"
@@ -1254,10 +1339,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-09-16T03:31:50Z",
-                "open_issues": 296,
+                "open_issues": 297,
                 "owner": "PaddlePaddle",
                 "repo": "PaddleOCR",
-                "stars": 93408,
+                "stars": 93438,
                 "topics": [
                   "ai4science",
                   "chineseocr",
@@ -1288,11 +1373,11 @@
                 "id": 765083837,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T13:45:37Z",
+                "last_commit": "2026-11-29T01:27:59Z",
                 "open_issues": 28,
                 "owner": "opendatalab",
                 "repo": "MinerU",
-                "stars": 84446,
+                "stars": 84475,
                 "topics": [
                   "ai4science",
                   "document-analysis",
@@ -1326,11 +1411,11 @@
                 "id": 712111618,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:04:15Z",
-                "open_issues": 88,
+                "last_commit": "2026-11-28T13:20:17Z",
+                "open_issues": 90,
                 "owner": "datalab-to",
                 "repo": "marker",
-                "stars": 41100,
+                "stars": 41112,
                 "topics": [
                   "deep-learning",
                   "document-conversion",
@@ -1367,7 +1452,7 @@
                 "open_issues": 24,
                 "owner": "opendataloader-project",
                 "repo": "opendataloader-pdf",
-                "stars": 30379,
+                "stars": 30380,
                 "topics": [
                   "a11y",
                   "accessibility",
@@ -1409,7 +1494,7 @@
                 "open_issues": 94,
                 "owner": "allenai",
                 "repo": "olmocr",
-                "stars": 19866,
+                "stars": 19867,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -1427,10 +1512,10 @@
                 "language": "HTML",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-24T21:10:25Z",
-                "open_issues": 499,
+                "open_issues": 500,
                 "owner": "Unstructured-IO",
                 "repo": "unstructured",
-                "stars": 15801,
+                "stars": 15803,
                 "topics": [
                   "data-pipelines",
                   "deep-learning",
@@ -1472,7 +1557,7 @@
                 "open_issues": 10,
                 "owner": "datalab-to",
                 "repo": "chandra",
-                "stars": 12784,
+                "stars": 12783,
                 "topics": [
                   "ai",
                   "document-ai",
@@ -1526,10 +1611,10 @@
                 "language": "Python",
                 "license": "AGPL-3.0",
                 "last_commit": "2025-01-03T02:00:20Z",
-                "open_issues": 107,
+                "open_issues": 108,
                 "owner": "opendatalab",
                 "repo": "PDF-Extract-Kit",
-                "stars": 10087,
+                "stars": 10086,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -1546,11 +1631,11 @@
                 "id": 5797013,
                 "language": "Java",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T10:24:22Z",
-                "open_issues": 285,
+                "last_commit": "2026-11-28T23:34:09Z",
+                "open_issues": 287,
                 "owner": "grobidOrg",
                 "repo": "grobid",
-                "stars": 5249,
+                "stars": 5251,
                 "topics": [
                   "bibliographical-references",
                   "crf",
@@ -1779,7 +1864,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-09-30T18:07:21Z",
-                "open_issues": 123,
+                "open_issues": 125,
                 "owner": "stanford-oval",
                 "repo": "storm",
                 "stars": 31975,
@@ -1813,7 +1898,7 @@
                 "open_issues": 164,
                 "owner": "Future-House",
                 "repo": "paper-qa",
-                "stars": 9684,
+                "stars": 9693,
                 "topics": [
                   "ai",
                   "rag",
@@ -1836,10 +1921,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2025-08-13T04:16:46Z",
-                "open_issues": 12,
+                "open_issues": 11,
                 "owner": "AkariAsai",
                 "repo": "OpenScholar",
-                "stars": 1697,
+                "stars": 1698,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -1856,11 +1941,11 @@
                 "id": 1404880073,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-20T21:35:16Z",
-                "open_issues": 15,
+                "last_commit": "2026-11-28T23:40:03Z",
+                "open_issues": 12,
                 "owner": "chenxiachan",
                 "repo": "textfold",
-                "stars": 1574,
+                "stars": 1605,
                 "topics": [
                   "arxiv",
                   "llm",
@@ -1941,11 +2026,11 @@
                 "id": 1167300963,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:49:47Z",
+                "last_commit": "2026-11-28T15:05:01Z",
                 "open_issues": 54,
                 "owner": "Imbad0202",
                 "repo": "academic-research-skills",
-                "stars": 58893,
+                "stars": 58967,
                 "topics": [
                   "academic-pipeline",
                   "academic-writing",
@@ -1971,11 +2056,11 @@
                 "id": 1232669890,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T11:11:24Z",
-                "open_issues": 109,
+                "last_commit": "2026-11-28T09:40:50Z",
+                "open_issues": 95,
                 "owner": "microsoft",
                 "repo": "SkillOpt",
-                "stars": 19325,
+                "stars": 19361,
                 "topics": [
                   "agent-skills",
                   "self-evolving-agents"
@@ -1995,11 +2080,11 @@
                 "id": 1224575142,
                 "language": "JavaScript",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:00:16Z",
+                "last_commit": "2026-11-28T22:38:05Z",
                 "open_issues": 22,
                 "owner": "Orkas-AI",
                 "repo": "Orkas",
-                "stars": 8133,
+                "stars": 8137,
                 "topics": [
                   "agent-collaboration",
                   "agent-harness",
@@ -2041,7 +2126,7 @@
                 "open_issues": 0,
                 "owner": "Galaxy-Dawn",
                 "repo": "claude-scholar",
-                "stars": 6120,
+                "stars": 6126,
                 "topics": [
                   "academic-research",
                   "ai-agents",
@@ -2071,11 +2156,11 @@
                 "id": 1287804060,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:53:24Z",
-                "open_issues": 41,
+                "last_commit": "2026-11-29T05:28:16Z",
+                "open_issues": 39,
                 "owner": "aipoch",
                 "repo": "open-science",
-                "stars": 5588,
+                "stars": 5592,
                 "topics": [
                   "agent-skills",
                   "ai-agent",
@@ -2141,11 +2226,11 @@
                 "id": 1288402762,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T04:15:17Z",
-                "open_issues": 33,
+                "last_commit": "2026-11-29T06:30:27Z",
+                "open_issues": 4,
                 "owner": "synthetic-sciences",
                 "repo": "openscience",
-                "stars": 4447,
+                "stars": 4452,
                 "topics": [
                   "agent",
                   "ai",
@@ -2184,7 +2269,7 @@
                 "open_issues": 26,
                 "owner": "ai4s-research",
                 "repo": "open-science",
-                "stars": 2140,
+                "stars": 2142,
                 "topics": [
                   "ai-agent",
                   "ai-for-science",
@@ -2226,7 +2311,7 @@
                 "open_issues": 18,
                 "owner": "K-Dense-AI",
                 "repo": "k-dense-byok",
-                "stars": 1479,
+                "stars": 1482,
                 "topics": [
                   "agentic-ai",
                   "ai-agent",
@@ -2262,7 +2347,7 @@
                 "open_issues": 7,
                 "owner": "matlab",
                 "repo": "matlab-agentic-toolkit",
-                "stars": 1352,
+                "stars": 1354,
                 "topics": [
                   "agent-skills",
                   "claude-code",
@@ -2324,7 +2409,7 @@
                 "open_issues": 41,
                 "owner": "PharMolix",
                 "repo": "OpenBioMed",
-                "stars": 1111,
+                "stars": 1113,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -2345,7 +2430,7 @@
                 "open_issues": 3,
                 "owner": "xuzhougeng",
                 "repo": "wisp-science",
-                "stars": 1086,
+                "stars": 1087,
                 "topics": [
                   "ai-agent",
                   "ai-for-science",
@@ -2364,27 +2449,6 @@
             },
             {
               "node_type": "item",
-              "title": "BrainPilot",
-              "description": "Open-source multi-agent research platform for brain science where a coordinating PI agent directs specialist agents across literature research, study design, coding, data analysis, writing, and audit, with configurable model providers, extensible skills and tools, human oversight, and an inspectable Graph of Trace; self-hostable with optional hosted cloud (NeuroAIHub, 1.1K+ stars, AGPL-3.0, 2026)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": "BrainPilot: Automating Brain Discovery with Agentic Research",
-                "homepage": "https://brainpilot.chat",
-                "id": 1268217254,
-                "language": "TypeScript",
-                "license": "AGPL-3.0",
-                "last_commit": "2026-11-17T01:00:50Z",
-                "open_issues": 35,
-                "owner": "NeuroAIHub",
-                "repo": "BrainPilot",
-                "stars": 1077,
-                "topics": []
-              },
-              "first_seen": "2026-11-05T06:25:26.014Z"
-            },
-            {
-              "node_type": "item",
               "title": "Qinyan Academic Skills",
               "description": "Curated, multilingual library of 182 installable AI agent skills for end-to-end academic research spanning literature discovery, scientific writing, grant development, bioinformatics, drug discovery, clinical research, machine learning, and data analysis (779+ stars, MIT License, 2026)",
               "children": [],
@@ -2399,7 +2463,7 @@
                 "open_issues": 1,
                 "owner": "LeonChaoX",
                 "repo": "qinyan-academic-skills",
-                "stars": 1075,
+                "stars": 1078,
                 "topics": [
                   "academic",
                   "ai-assistant",
@@ -2414,6 +2478,27 @@
                 ]
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
+            },
+            {
+              "node_type": "item",
+              "title": "BrainPilot",
+              "description": "Open-source multi-agent research platform for brain science where a coordinating PI agent directs specialist agents across literature research, study design, coding, data analysis, writing, and audit, with configurable model providers, extensible skills and tools, human oversight, and an inspectable Graph of Trace; self-hostable with optional hosted cloud (NeuroAIHub, 1.1K+ stars, AGPL-3.0, 2026)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "BrainPilot: Automating Brain Discovery with Agentic Research",
+                "homepage": "https://brainpilot.chat",
+                "id": 1268217254,
+                "language": "TypeScript",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-28T10:44:05Z",
+                "open_issues": 35,
+                "owner": "NeuroAIHub",
+                "repo": "BrainPilot",
+                "stars": 1077,
+                "topics": []
+              },
+              "first_seen": "2026-11-05T06:25:26.014Z"
             },
             {
               "node_type": "item",
@@ -2460,11 +2545,11 @@
                 "id": 1290445936,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T13:01:24Z",
+                "last_commit": "2026-11-29T06:41:57Z",
                 "open_issues": 0,
                 "owner": "PKU-YuanGroup",
                 "repo": "OpenAI4S",
-                "stars": 674,
+                "stars": 675,
                 "topics": [
                   "agent",
                   "ai4science",
@@ -2567,7 +2652,7 @@
                 "open_issues": 2,
                 "owner": "K-Dense-AI",
                 "repo": "science-superpowers",
-                "stars": 378,
+                "stars": 379,
                 "topics": [
                   "agent-skills",
                   "ai-agents",
@@ -2625,11 +2710,11 @@
                 "id": 1292263276,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-26T15:45:54Z",
-                "open_issues": 59,
+                "last_commit": "2026-11-28T15:07:06Z",
+                "open_issues": 57,
                 "owner": "KalarisLabs",
                 "repo": "research-agent-skills",
-                "stars": 199,
+                "stars": 203,
                 "topics": [
                   "academic-research",
                   "academic-writing",
@@ -2729,10 +2814,10 @@
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
                 "last_commit": "2026-11-28T06:00:25Z",
-                "open_issues": 229,
+                "open_issues": 231,
                 "owner": "yilewang",
                 "repo": "llm-for-zotero",
-                "stars": 3641,
+                "stars": 3650,
                 "topics": [
                   "academic-paper",
                   "codex",
@@ -2759,7 +2844,7 @@
                 "id": 892394936,
                 "language": "JavaScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-25T16:41:18Z",
+                "last_commit": "2026-11-28T20:55:51Z",
                 "open_issues": 77,
                 "owner": "papersgpt",
                 "repo": "papersgpt-for-zotero",
@@ -2812,7 +2897,7 @@
                 "open_issues": 0,
                 "owner": "WUBING2023",
                 "repo": "PaperSpine",
-                "stars": 6440,
+                "stars": 6441,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -2830,7 +2915,7 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T20:45:08Z",
-                "open_issues": 499,
+                "open_issues": 498,
                 "owner": "brianpetro",
                 "repo": "obsidian-smart-connections",
                 "stars": 5584,
@@ -2865,7 +2950,7 @@
                 "open_issues": 23,
                 "owner": "delibae",
                 "repo": "claude-prism",
-                "stars": 1866,
+                "stars": 1867,
                 "topics": [
                   "academic",
                   "ai",
@@ -2905,7 +2990,7 @@
                 "open_issues": 0,
                 "owner": "labarba",
                 "repo": "sciwrite",
-                "stars": 1036,
+                "stars": 1144,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -3056,7 +3141,7 @@
                 "open_issues": 0,
                 "owner": "zjunlp",
                 "repo": "SciAtlas",
-                "stars": 175,
+                "stars": 176,
                 "topics": [
                   "agent",
                   "ai-agent",
@@ -3105,7 +3190,7 @@
                 "open_issues": 5,
                 "owner": "RManLuo",
                 "repo": "Awesome-LLM-KG",
-                "stars": 2619,
+                "stars": 2618,
                 "topics": [
                   "awsome",
                   "chatgpt",
@@ -3149,7 +3234,7 @@
                 "open_issues": 192,
                 "owner": "karpathy",
                 "repo": "autoresearch",
-                "stars": 100727,
+                "stars": 100761,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -3170,7 +3255,7 @@
                 "open_issues": 77,
                 "owner": "wanshuiyin",
                 "repo": "Auto-claude-code-research-in-sleep",
-                "stars": 20024,
+                "stars": 20070,
                 "topics": [
                   "ai-research",
                   "ai-tools",
@@ -3212,7 +3297,7 @@
                 "open_issues": 251,
                 "owner": "microsoft",
                 "repo": "RD-Agent",
-                "stars": 15528,
+                "stars": 15543,
                 "topics": [
                   "agent",
                   "ai",
@@ -3242,7 +3327,7 @@
                 "open_issues": 125,
                 "owner": "SakanaAI",
                 "repo": "AI-Scientist",
-                "stars": 15054,
+                "stars": 15056,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -3263,7 +3348,7 @@
                 "open_issues": 24,
                 "owner": "aiming-lab",
                 "repo": "AutoResearchClaw",
-                "stars": 14967,
+                "stars": 14977,
                 "topics": [
                   "autonomous-research",
                   "citation-verification",
@@ -3290,11 +3375,11 @@
                 "id": 984096689,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T02:10:58Z",
-                "open_issues": 99,
+                "last_commit": "2026-11-29T02:40:36Z",
+                "open_issues": 103,
                 "owner": "algorithmicsuperintelligence",
                 "repo": "openevolve",
-                "stars": 7880,
+                "stars": 7886,
                 "topics": [
                   "alpha-evolve",
                   "alphacode",
@@ -3335,7 +3420,7 @@
                 "open_issues": 80,
                 "owner": "SakanaAI",
                 "repo": "AI-Scientist-v2",
-                "stars": 7564,
+                "stars": 7566,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -3356,7 +3441,7 @@
                 "open_issues": 53,
                 "owner": "HKUDS",
                 "repo": "AI-Researcher",
-                "stars": 5913,
+                "stars": 5914,
                 "topics": [
                   "ai-researcher"
                 ]
@@ -3379,7 +3464,7 @@
                 "open_issues": 54,
                 "owner": "EvoScientist",
                 "repo": "EvoScientist",
-                "stars": 5135,
+                "stars": 5138,
                 "topics": [
                   "ai-agent",
                   "ai4science",
@@ -3401,11 +3486,11 @@
                 "id": 1222257602,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-09-21T17:18:54Z",
-                "open_issues": 7,
+                "last_commit": "2026-11-28T10:01:13Z",
+                "open_issues": 6,
                 "owner": "microsoft",
                 "repo": "ResearchStudio",
-                "stars": 3844,
+                "stars": 3855,
                 "topics": [
                   "blog-generation",
                   "idea-generation",
@@ -3518,7 +3603,7 @@
                 "open_issues": 29,
                 "owner": "jennyzzt",
                 "repo": "dgm",
-                "stars": 2550,
+                "stars": 2553,
                 "topics": []
               },
               "first_seen": "2026-09-21T04:41:50.606Z"
@@ -3535,8 +3620,8 @@
                 "id": 942272855,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T06:00:55Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T06:49:36Z",
+                "open_issues": 7,
                 "owner": "mims-harvard",
                 "repo": "ToolUniverse",
                 "stars": 1811,
@@ -3577,7 +3662,7 @@
                 "open_issues": 3,
                 "owner": "WecoAI",
                 "repo": "aideml",
-                "stars": 1634,
+                "stars": 1636,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -3639,7 +3724,7 @@
                 "open_issues": 8,
                 "owner": "OpenRaiser",
                 "repo": "NanoResearch",
-                "stars": 1339,
+                "stars": 1341,
                 "topics": [
                   "agent-skills",
                   "agents",
@@ -3695,7 +3780,7 @@
                 "open_issues": 10,
                 "owner": "google-deepmind",
                 "repo": "funsearch",
-                "stars": 1158,
+                "stars": 1160,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -3716,7 +3801,7 @@
                 "open_issues": 1,
                 "owner": "RUC-NLPIR",
                 "repo": "Arbor",
-                "stars": 1157,
+                "stars": 1158,
                 "topics": [
                   "agents",
                   "autonomous-agents",
@@ -3741,7 +3826,7 @@
                 "open_issues": 30,
                 "owner": "Human-Agent-Society",
                 "repo": "CORAL",
-                "stars": 1153,
+                "stars": 1154,
                 "topics": [
                   "agent-framework",
                   "agent-orchestration",
@@ -3783,7 +3868,7 @@
                 "open_issues": 4,
                 "owner": "wu-yc",
                 "repo": "LabClaw",
-                "stars": 1071,
+                "stars": 1072,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -3804,7 +3889,7 @@
                 "open_issues": 11,
                 "owner": "beita6969",
                 "repo": "ScienceClaw",
-                "stars": 1033,
+                "stars": 1034,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -3867,10 +3952,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-20T16:33:28Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "SakanaAI",
                 "repo": "AI-Scientist-v3",
-                "stars": 788,
+                "stars": 795,
                 "topics": []
               },
               "first_seen": "2026-11-26T07:59:58.320Z"
@@ -4289,8 +4374,8 @@
                 "id": 1303463449,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T01:48:05Z",
-                "open_issues": 3,
+                "last_commit": "2026-11-28T14:12:07Z",
+                "open_issues": 2,
                 "owner": "Tencent-Hunyuan",
                 "repo": "Hyra-results",
                 "stars": 268,
@@ -4343,7 +4428,7 @@
                 "open_issues": 1,
                 "owner": "dualverse-ai",
                 "repo": "station",
-                "stars": 218,
+                "stars": 220,
                 "topics": [
                   "ai",
                   "ai-agent",
@@ -4567,11 +4652,11 @@
                 "id": 1141514363,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T04:09:39Z",
-                "open_issues": 426,
+                "last_commit": "2026-11-28T11:06:10Z",
+                "open_issues": 431,
                 "owner": "harbor-framework",
                 "repo": "terminal-bench-science",
-                "stars": 986,
+                "stars": 987,
                 "topics": [
                   "agentic-ai",
                   "ai-for-science",
@@ -4825,8 +4910,8 @@
                 "id": 1280019852,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-28T04:59:07Z",
-                "open_issues": 10,
+                "last_commit": "2026-11-29T05:44:49Z",
+                "open_issues": 12,
                 "owner": "shuxiachai",
                 "repo": "academic-commercialization-agent",
                 "stars": 811,
@@ -4896,10 +4981,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-01-13T19:18:14Z",
-                "open_issues": 140,
+                "open_issues": 141,
                 "owner": "google-deepmind",
                 "repo": "alphageometry",
-                "stars": 4909,
+                "stars": 4911,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -4920,7 +5005,7 @@
                 "open_issues": 146,
                 "owner": "snap-stanford",
                 "repo": "Biomni",
-                "stars": 4117,
+                "stars": 4118,
                 "topics": [
                   "agent",
                   "ai",
@@ -4974,7 +5059,7 @@
                 "open_issues": 12,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-Prover-V2",
-                "stars": 1330,
+                "stars": 1331,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -4991,8 +5076,8 @@
                 "id": 1166871123,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T11:20:36Z",
-                "open_issues": 102,
+                "last_commit": "2026-11-28T12:19:28Z",
+                "open_issues": 104,
                 "owner": "ClawBio",
                 "repo": "ClawBio",
                 "stars": 1193,
@@ -5025,7 +5110,7 @@
                 "open_issues": 46,
                 "owner": "psi-oss",
                 "repo": "get-physics-done",
-                "stars": 982,
+                "stars": 984,
                 "topics": [
                   "agentic-ai",
                   "claude",
@@ -5056,7 +5141,7 @@
                 "open_issues": 12,
                 "owner": "lean-dojo",
                 "repo": "LeanDojo",
-                "stars": 855,
+                "stars": 856,
                 "topics": [
                   "lean",
                   "lean4",
@@ -5083,7 +5168,7 @@
                 "open_issues": 1,
                 "owner": "math-ai-org",
                 "repo": "mathcode",
-                "stars": 752,
+                "stars": 751,
                 "topics": [
                   "agent",
                   "ai",
@@ -5111,7 +5196,7 @@
                 "open_issues": 22,
                 "owner": "mims-harvard",
                 "repo": "TxAgent",
-                "stars": 657,
+                "stars": 656,
                 "topics": [
                   "agents",
                   "precision-medicine",
@@ -5156,8 +5241,8 @@
                 "id": 978815842,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-13T23:54:45Z",
-                "open_issues": 1,
+                "last_commit": "2026-11-29T03:42:44Z",
+                "open_issues": 2,
                 "owner": "csml-rpi",
                 "repo": "Foam-Agent",
                 "stars": 375,
@@ -5253,7 +5338,7 @@
                 "open_issues": 14,
                 "owner": "lean-dojo",
                 "repo": "TorchLean",
-                "stars": 219,
+                "stars": 220,
                 "topics": [
                   "ai4math",
                   "ai4science",
@@ -5369,10 +5454,10 @@
                 "language": "Lean",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-23T16:21:58Z",
-                "open_issues": 8,
+                "open_issues": 9,
                 "owner": "google-deepmind",
                 "repo": "formal-quantum-computation",
-                "stars": 117,
+                "stars": 119,
                 "topics": []
               },
               "first_seen": "2026-11-27T08:03:14.025Z"
@@ -5405,6 +5490,27 @@
             },
             {
               "node_type": "item",
+              "title": "AI CFD Scientist (RPI CSML, arXiv 2026)",
+              "description": "Open-ended AI scientist for computational fluid dynamics that spans literature-grounded ideation, OpenFOAM execution via Foam-Agent, vision-language physics verification of rendered flow fields, source-code modification for new physical models, and figure-grounded LaTeX manuscript writing within a single inspectable workflow (43+ stars, Python)",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": null,
+                "homepage": null,
+                "id": 1155865377,
+                "language": "Python",
+                "license": null,
+                "last_commit": "2026-11-20T17:04:53Z",
+                "open_issues": 1,
+                "owner": "csml-rpi",
+                "repo": "AI-CFD-Scientist",
+                "stars": 64,
+                "topics": []
+              },
+              "first_seen": "2026-08-28T11:11:20.681Z"
+            },
+            {
+              "node_type": "item",
               "title": "STAgent",
               "description": "Multimodal LLM-based AI agent enabling deep research in spatial transcriptomics, automating analysis and interpretation of spatial gene expression data (Harvard LiuLab, bioRxiv 2025)",
               "children": [],
@@ -5431,27 +5537,6 @@
                   "transcriptomics-data",
                   "transcriptomics-datasets"
                 ]
-              },
-              "first_seen": "2026-08-28T11:11:20.681Z"
-            },
-            {
-              "node_type": "item",
-              "title": "AI CFD Scientist (RPI CSML, arXiv 2026)",
-              "description": "Open-ended AI scientist for computational fluid dynamics that spans literature-grounded ideation, OpenFOAM execution via Foam-Agent, vision-language physics verification of rendered flow fields, source-code modification for new physical models, and figure-grounded LaTeX manuscript writing within a single inspectable workflow (43+ stars, Python)",
-              "children": [],
-              "repo_info": {
-                "archived": false,
-                "description": null,
-                "homepage": null,
-                "id": 1155865377,
-                "language": "Python",
-                "license": null,
-                "last_commit": "2026-11-20T17:04:53Z",
-                "open_issues": 1,
-                "owner": "csml-rpi",
-                "repo": "AI-CFD-Scientist",
-                "stars": 63,
-                "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
             },
@@ -5509,8 +5594,8 @@
                 "id": 1410035547,
                 "language": "Lean",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T07:29:39Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-29T05:04:33Z",
+                "open_issues": 3,
                 "owner": "HuggingMath",
                 "repo": "theorem-os",
                 "stars": 1,
@@ -5555,7 +5640,7 @@
                 "open_issues": 24,
                 "owner": "sinaptik-ai",
                 "repo": "pandas-ai",
-                "stars": 23972,
+                "stars": 23968,
                 "topics": [
                   "ai",
                   "csv",
@@ -5590,7 +5675,7 @@
                 "open_issues": 170,
                 "owner": "cleanlab",
                 "repo": "cleanlab",
-                "stars": 11763,
+                "stars": 11762,
                 "topics": [
                   "active-learning",
                   "annotation",
@@ -5632,7 +5717,7 @@
                 "open_issues": 22,
                 "owner": "snorkel-team",
                 "repo": "snorkel",
-                "stars": 6029,
+                "stars": 6030,
                 "topics": [
                   "ai",
                   "data-augmentation",
@@ -5677,7 +5762,7 @@
                 "open_issues": 116,
                 "owner": "rtqichen",
                 "repo": "torchdiffeq",
-                "stars": 6501,
+                "stars": 6502,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -5698,7 +5783,7 @@
                 "open_issues": 117,
                 "owner": "SciML",
                 "repo": "DifferentialEquations.jl",
-                "stars": 3187,
+                "stars": 3188,
                 "topics": [
                   "dae",
                   "dde",
@@ -5740,7 +5825,7 @@
                 "open_issues": 275,
                 "owner": "patrick-kidger",
                 "repo": "diffrax",
-                "stars": 2132,
+                "stars": 2134,
                 "topics": [
                   "deep-learning",
                   "differential-equations",
@@ -5770,7 +5855,7 @@
                 "open_issues": 41,
                 "owner": "DiffEqML",
                 "repo": "torchdyn",
-                "stars": 1584,
+                "stars": 1585,
                 "topics": [
                   "control-theory",
                   "deep-equilibrium-models",
@@ -5799,7 +5884,7 @@
                 "language": "Julia",
                 "license": "MIT",
                 "last_commit": "2026-10-18T04:32:04Z",
-                "open_issues": 54,
+                "open_issues": 56,
                 "owner": "SciML",
                 "repo": "DiffEqFlux.jl",
                 "stars": 931,
@@ -5895,7 +5980,7 @@
                 "open_issues": 51,
                 "owner": "maziarraissi",
                 "repo": "PINNs",
-                "stars": 6263,
+                "stars": 6262,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -5916,7 +6001,7 @@
                 "open_issues": 327,
                 "owner": "lululxvi",
                 "repo": "deepxde",
-                "stars": 4514,
+                "stars": 4515,
                 "topics": [
                   "deep-learning",
                   "deeponet",
@@ -5948,10 +6033,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T20:23:31Z",
-                "open_issues": 108,
+                "open_issues": 106,
                 "owner": "NVIDIA",
                 "repo": "physicsnemo",
-                "stars": 3482,
+                "stars": 3486,
                 "topics": [
                   "deep-learning",
                   "machine-learning",
@@ -6008,8 +6093,8 @@
                 "id": 84996091,
                 "language": "Julia",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T06:51:50Z",
-                "open_issues": 164,
+                "last_commit": "2026-11-28T19:01:29Z",
+                "open_issues": 166,
                 "owner": "SciML",
                 "repo": "NeuralPDE.jl",
                 "stars": 1241,
@@ -6098,7 +6183,7 @@
                 "open_issues": 265,
                 "owner": "KindXiaoming",
                 "repo": "pykan",
-                "stars": 16345,
+                "stars": 16343,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -6119,7 +6204,7 @@
                 "open_issues": 145,
                 "owner": "astroautomata",
                 "repo": "PySR",
-                "stars": 4311,
+                "stars": 4314,
                 "topics": [
                   "algorithm",
                   "automl",
@@ -6156,7 +6241,7 @@
                 "open_issues": 61,
                 "owner": "neuraloperator",
                 "repo": "neuraloperator",
-                "stars": 4005,
+                "stars": 4004,
                 "topics": [
                   "fno",
                   "fourier-neural-operator",
@@ -6213,7 +6298,7 @@
                 "open_issues": 98,
                 "owner": "dynamicslab",
                 "repo": "pysindy",
-                "stars": 1933,
+                "stars": 1932,
                 "topics": [
                   "dynamical-systems",
                   "machine-learning",
@@ -6241,7 +6326,7 @@
                 "open_issues": 60,
                 "owner": "PyDMD",
                 "repo": "PyDMD",
-                "stars": 1268,
+                "stars": 1267,
                 "topics": [
                   "data-driven",
                   "dmd",
@@ -6293,7 +6378,7 @@
                 "open_issues": 1,
                 "owner": "Gen-Verse",
                 "repo": "JEPA-Anything",
-                "stars": 418,
+                "stars": 419,
                 "topics": [
                   "ai4science",
                   "biomedical",
@@ -6378,7 +6463,7 @@
                 "language": "Jupyter Notebook",
                 "license": "MIT",
                 "last_commit": "2026-11-01T13:06:52Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "Ceyron",
                 "repo": "exponax",
                 "stars": 235,
@@ -6533,7 +6618,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T16:48:18Z",
-                "open_issues": 91,
+                "open_issues": 97,
                 "owner": "sbi-dev",
                 "repo": "sbi",
                 "stars": 893,
@@ -6560,8 +6645,8 @@
                 "id": 599950865,
                 "language": "Python",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-27T15:26:27Z",
-                "open_issues": 208,
+                "last_commit": "2026-11-28T15:03:27Z",
+                "open_issues": 207,
                 "owner": "deepinv",
                 "repo": "deepinv",
                 "stars": 861,
@@ -6614,7 +6699,7 @@
                 "open_issues": 53,
                 "owner": "HKUDS",
                 "repo": "AI-Researcher",
-                "stars": 5913,
+                "stars": 5914,
                 "topics": [
                   "ai-researcher"
                 ]
@@ -6683,7 +6768,7 @@
                     "open_issues": 311,
                     "owner": "google-deepmind",
                     "repo": "alphafold",
-                    "stars": 14961,
+                    "stars": 14960,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -6704,7 +6789,7 @@
                     "open_issues": 26,
                     "owner": "google-deepmind",
                     "repo": "alphafold3",
-                    "stars": 8819,
+                    "stars": 8816,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -6722,7 +6807,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-08-20T19:01:34Z",
-                    "open_issues": 1302,
+                    "open_issues": 1303,
                     "owner": "deepchem",
                     "repo": "deepchem",
                     "stars": 7167,
@@ -6750,10 +6835,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-05-29T08:20:25Z",
-                    "open_issues": 152,
+                    "open_issues": 150,
                     "owner": "jwohlwend",
                     "repo": "boltz",
-                    "stars": 4347,
+                    "stars": 4348,
                     "topics": [
                       "binding-prediction",
                       "drug-discovery",
@@ -6775,10 +6860,10 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-05-29T08:20:25Z",
-                    "open_issues": 152,
+                    "open_issues": 150,
                     "owner": "jwohlwend",
                     "repo": "boltz",
-                    "stars": 4347,
+                    "stars": 4348,
                     "topics": [
                       "binding-prediction",
                       "drug-discovery",
@@ -6803,7 +6888,7 @@
                     "open_issues": 115,
                     "owner": "Biohub",
                     "repo": "esm-archive",
-                    "stars": 4175,
+                    "stars": 4174,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -6824,7 +6909,7 @@
                     "open_issues": 138,
                     "owner": "rdkit",
                     "repo": "rdkit",
-                    "stars": 3708,
+                    "stars": 3710,
                     "topics": [
                       "c-plus-plus",
                       "cheminformatics",
@@ -6850,7 +6935,7 @@
                     "open_issues": 246,
                     "owner": "aqlaboratory",
                     "repo": "openfold",
-                    "stars": 3461,
+                    "stars": 3460,
                     "topics": [
                       "alphafold2",
                       "protein-structure",
@@ -6875,7 +6960,7 @@
                     "open_issues": 247,
                     "owner": "RosettaCommons",
                     "repo": "RFdiffusion",
-                    "stars": 3151,
+                    "stars": 3153,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -6938,7 +7023,7 @@
                     "open_issues": 423,
                     "owner": "sokrypton",
                     "repo": "ColabFold",
-                    "stars": 3000,
+                    "stars": 3001,
                     "topics": [
                       "bioinformatics",
                       "multiple-sequence-alignment",
@@ -6990,7 +7075,7 @@
                     "open_issues": 100,
                     "owner": "microsoft",
                     "repo": "Graphormer",
-                    "stars": 2486,
+                    "stars": 2487,
                     "topics": [
                       "ai4science",
                       "deep-learning",
@@ -7017,7 +7102,7 @@
                     "open_issues": 127,
                     "owner": "bytedance",
                     "repo": "Protenix",
-                    "stars": 2129,
+                    "stars": 2132,
                     "topics": [
                       "ai4science",
                       "research"
@@ -7160,7 +7245,7 @@
                     "open_issues": 193,
                     "owner": "steineggerlab",
                     "repo": "foldseek",
-                    "stars": 1333,
+                    "stars": 1334,
                     "topics": [
                       "alignments",
                       "bioinformatics",
@@ -7186,7 +7271,7 @@
                     "open_issues": 20,
                     "owner": "agemagician",
                     "repo": "ProtTrans",
-                    "stars": 1323,
+                    "stars": 1324,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -7281,7 +7366,7 @@
                     "open_issues": 76,
                     "owner": "PaddlePaddle",
                     "repo": "PaddleHelix",
-                    "stars": 1122,
+                    "stars": 1121,
                     "topics": [
                       "biocomputing",
                       "ddi",
@@ -7387,7 +7472,7 @@
                     "open_issues": 72,
                     "owner": "aqlaboratory",
                     "repo": "openfold-3",
-                    "stars": 935,
+                    "stars": 936,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -7615,7 +7700,7 @@
                     "open_issues": 14,
                     "owner": "aurekaresearch",
                     "repo": "OpenDDE",
-                    "stars": 544,
+                    "stars": 545,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -8059,7 +8144,7 @@
                     "open_issues": 7,
                     "owner": "NVIDIA-BioNeMo",
                     "repo": "proteina",
-                    "stars": 283,
+                    "stars": 284,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -8442,6 +8527,27 @@
                 },
                 {
                   "node_type": "item",
+                  "title": "LDDM (bioRxiv 2026)",
+                  "description": "Unified pocket-conditioned 3D generative model for synthesizable structure-based drug design covering de novo design, fragment growing and linking, docking, partial docking for covalent ligands, and locally programmable design within a single model, with synthesizable generation in virtual chemical spaces validated in prospective ligand-design case studies; Zenodo-released models and data (EPFL LPDI, 105+ stars, MIT License, 2026)",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "A Unified 3D Generative Model for Synthesizable Structure-Based Drug Design.",
+                    "homepage": null,
+                    "id": 1371127981,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-25T10:48:10Z",
+                    "open_issues": 1,
+                    "owner": "LPDI-EPFL",
+                    "repo": "lddm",
+                    "stars": 105,
+                    "topics": []
+                  },
+                  "first_seen": "2026-11-29T07:04:46.785Z"
+                },
+                {
+                  "node_type": "item",
                   "title": "SwitchCraft",
                   "description": "Programmatic framework for designing state-switching proteins via backpropagation through compositional design constraints parameterized by structure prediction models; enables de novo design of allosteric regulators and fluorescent biosensors for arbitrary small-molecule analytes (79+ stars, MIT License, ICML 2026)",
                   "children": [],
@@ -8643,7 +8749,7 @@
                     "open_issues": 360,
                     "owner": "google-deepmind",
                     "repo": "deepmind-research",
-                    "stars": 15312,
+                    "stars": 15314,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -8664,7 +8770,7 @@
                     "open_issues": 59,
                     "owner": "ArcInstitute",
                     "repo": "evo2",
-                    "stars": 4343,
+                    "stars": 4344,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -8719,7 +8825,7 @@
                     "open_issues": 9,
                     "owner": "google-deepmind",
                     "repo": "alphagenome",
-                    "stars": 2255,
+                    "stars": 2256,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -8793,7 +8899,7 @@
                     "id": 350399100,
                     "language": "Python",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-27T13:16:36Z",
+                    "last_commit": "2026-11-28T10:31:56Z",
                     "open_issues": 27,
                     "owner": "omicverse",
                     "repo": "omicverse",
@@ -8972,7 +9078,7 @@
                     "open_issues": 73,
                     "owner": "jerryji1993",
                     "repo": "DNABERT",
-                    "stars": 784,
+                    "stars": 783,
                     "topics": [
                       "deep-learning",
                       "dnabert-model",
@@ -9079,7 +9185,7 @@
                     "open_issues": 52,
                     "owner": "MAGICS-LAB",
                     "repo": "DNABERT_2",
-                    "stars": 521,
+                    "stars": 520,
                     "topics": [
                       "covid",
                       "dataset",
@@ -9289,8 +9395,8 @@
                     "id": 352969947,
                     "language": "Python",
                     "license": null,
-                    "last_commit": "2026-11-26T16:14:49Z",
-                    "open_issues": 8,
+                    "last_commit": "2026-11-28T09:18:00Z",
+                    "open_issues": 7,
                     "owner": "HKU-BAL",
                     "repo": "Clair3",
                     "stars": 402,
@@ -9402,7 +9508,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-23T23:27:24Z",
-                    "open_issues": 24,
+                    "open_issues": 25,
                     "owner": "Genentech",
                     "repo": "gReLU",
                     "stars": 367,
@@ -10104,7 +10210,7 @@
                     "open_issues": 1,
                     "owner": "NVIDIA-BioNeMo",
                     "repo": "CodonFM",
-                    "stars": 104,
+                    "stars": 105,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -10239,7 +10345,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-10-20T18:13:07Z",
-                    "open_issues": 13,
+                    "open_issues": 12,
                     "owner": "cafferychen777",
                     "repo": "ChatSpatial",
                     "stars": 49,
@@ -10312,7 +10418,7 @@
                     "open_issues": 59,
                     "owner": "DeepLabCut",
                     "repo": "DeepLabCut",
-                    "stars": 5840,
+                    "stars": 5845,
                     "topics": [
                       "animal-pose-estimation",
                       "behavior-analysis",
@@ -10344,7 +10450,7 @@
                     "open_issues": 54,
                     "owner": "facebookresearch",
                     "repo": "tribev2",
-                    "stars": 3375,
+                    "stars": 3378,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -10365,7 +10471,7 @@
                     "open_issues": 75,
                     "owner": "jeshraghian",
                     "repo": "snntorch",
-                    "stars": 2109,
+                    "stars": 2111,
                     "topics": [
                       "machine-learning",
                       "neural-networks",
@@ -10393,11 +10499,11 @@
                     "id": 1235740,
                     "language": "Python",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-27T09:42:00Z",
-                    "open_issues": 289,
+                    "last_commit": "2026-11-28T13:19:46Z",
+                    "open_issues": 284,
                     "owner": "nilearn",
                     "repo": "nilearn",
-                    "stars": 1461,
+                    "stars": 1462,
                     "topics": [
                       "brain-connectivity",
                       "brain-imaging",
@@ -10428,7 +10534,7 @@
                     "open_issues": 64,
                     "owner": "braindecode",
                     "repo": "braindecode",
-                    "stars": 1345,
+                    "stars": 1346,
                     "topics": [
                       "deep-learning",
                       "ecog",
@@ -10462,7 +10568,7 @@
                     "open_issues": 11,
                     "owner": "facebookresearch",
                     "repo": "brain2qwerty",
-                    "stars": 1277,
+                    "stars": 1281,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -10509,7 +10615,7 @@
                     "open_issues": 337,
                     "owner": "SpikeInterface",
                     "repo": "spikeinterface",
-                    "stars": 880,
+                    "stars": 881,
                     "topics": [
                       "electrophysiology",
                       "neuroscience",
@@ -10562,7 +10668,7 @@
                     "open_issues": 55,
                     "owner": "935963004",
                     "repo": "LaBraM",
-                    "stars": 694,
+                    "stars": 695,
                     "topics": []
                   },
                   "first_seen": "2026-10-18T04:16:56.141Z"
@@ -10637,7 +10743,7 @@
                     "open_issues": 88,
                     "owner": "facebookresearch",
                     "repo": "neuroai",
-                    "stars": 348,
+                    "stars": 350,
                     "topics": [
                       "deep-learning",
                       "neuroscience"
@@ -11035,7 +11141,7 @@
                     "open_issues": 20,
                     "owner": "MIC-DKFZ",
                     "repo": "nnUNet",
-                    "stars": 9082,
+                    "stars": 9084,
                     "topics": [
                       "segmentation"
                     ]
@@ -11055,10 +11161,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-27T23:47:05Z",
-                    "open_issues": 563,
+                    "open_issues": 564,
                     "owner": "Project-MONAI",
                     "repo": "MONAI",
-                    "stars": 8875,
+                    "stars": 8876,
                     "topics": [
                       "deep-learning",
                       "healthcare-imaging",
@@ -11083,11 +11189,11 @@
                     "id": 1069760430,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T20:33:14Z",
-                    "open_issues": 1410,
+                    "last_commit": "2026-11-29T06:58:31Z",
+                    "open_issues": 1219,
                     "owner": "maziyarpanahi",
                     "repo": "openmed",
-                    "stars": 5856,
+                    "stars": 5863,
                     "topics": [
                       "android",
                       "clinical-nlp",
@@ -11129,7 +11235,7 @@
                     "open_issues": 20,
                     "owner": "bowang-lab",
                     "repo": "MedSAM",
-                    "stars": 4459,
+                    "stars": 4461,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -11147,10 +11253,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-11-25T15:49:22Z",
-                    "open_issues": 93,
+                    "open_issues": 94,
                     "owner": "wasserth",
                     "repo": "TotalSegmentator",
-                    "stars": 3194,
+                    "stars": 3200,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -11171,7 +11277,7 @@
                     "open_issues": 1317,
                     "owner": "napari",
                     "repo": "napari",
-                    "stars": 2815,
+                    "stars": 2817,
                     "topics": [
                       "napari",
                       "numpy",
@@ -11222,7 +11328,7 @@
                     "open_issues": 109,
                     "owner": "microsoft",
                     "repo": "LLaVA-Med",
-                    "stars": 2244,
+                    "stars": 2245,
                     "topics": []
                   },
                   "first_seen": "2026-09-23T04:34:25.771Z"
@@ -11330,7 +11436,7 @@
                     "open_issues": 9,
                     "owner": "bowang-lab",
                     "repo": "MedRAX",
-                    "stars": 1256,
+                    "stars": 1257,
                     "topics": [
                       "agent",
                       "agentic-ai",
@@ -11530,7 +11636,7 @@
                     "open_issues": 0,
                     "owner": "gersteinlab",
                     "repo": "MedAgents",
-                    "stars": 375,
+                    "stars": 374,
                     "topics": [
                       "llm",
                       "llm-agent",
@@ -11599,7 +11705,7 @@
                     "open_issues": 10,
                     "owner": "AIM-Research-Lab",
                     "repo": "Medical-SAM3",
-                    "stars": 238,
+                    "stars": 239,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -11641,7 +11747,7 @@
                     "open_issues": 4,
                     "owner": "BiaPyX",
                     "repo": "BiaPy",
-                    "stars": 221,
+                    "stars": 222,
                     "topics": [
                       "biomedical-image-processing",
                       "classification",
@@ -11881,7 +11987,7 @@
                     "open_issues": 2,
                     "owner": "OpenDFM",
                     "repo": "LLM4Chemistry",
-                    "stars": 158,
+                    "stars": 159,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -11939,7 +12045,7 @@
                     "open_issues": 37,
                     "owner": "facebookresearch",
                     "repo": "fairchem",
-                    "stars": 2376,
+                    "stars": 2377,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -11957,7 +12063,7 @@
                     "language": "Python",
                     "license": "LGPL-3.0",
                     "last_commit": "2026-11-28T04:41:24Z",
-                    "open_issues": 239,
+                    "open_issues": 240,
                     "owner": "deepmodeling",
                     "repo": "deepmd-kit",
                     "stars": 2096,
@@ -12002,7 +12108,7 @@
                     "open_issues": 155,
                     "owner": "materialsproject",
                     "repo": "pymatgen",
-                    "stars": 2025,
+                    "stars": 2026,
                     "topics": [
                       "materials",
                       "materials-informatics",
@@ -12054,7 +12160,7 @@
                     "open_issues": 277,
                     "owner": "ACEsuit",
                     "repo": "mace",
-                    "stars": 1434,
+                    "stars": 1435,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -12093,7 +12199,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-24T18:55:39Z",
-                    "open_issues": 6,
+                    "open_issues": 7,
                     "owner": "mir-group",
                     "repo": "nequip",
                     "stars": 975,
@@ -12155,7 +12261,7 @@
                     "open_issues": 24,
                     "owner": "txie-93",
                     "repo": "cgcnn",
-                    "stars": 902,
+                    "stars": 903,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -12243,7 +12349,7 @@
                     "open_issues": 12,
                     "owner": "orbital-materials",
                     "repo": "orb-models",
-                    "stars": 630,
+                    "stars": 631,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -12264,7 +12370,7 @@
                     "open_issues": 18,
                     "owner": "microsoft",
                     "repo": "mattersim",
-                    "stars": 612,
+                    "stars": 613,
                     "topics": [
                       "ai4materials",
                       "ai4science",
@@ -12318,7 +12424,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-27T16:20:10Z",
-                    "open_issues": 0,
+                    "open_issues": 1,
                     "owner": "aiqm",
                     "repo": "torchani",
                     "stars": 568,
@@ -12405,8 +12511,8 @@
                     "id": 606244777,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-09-15T06:24:09Z",
-                    "open_issues": 10,
+                    "last_commit": "2026-11-29T04:19:14Z",
+                    "open_issues": 4,
                     "owner": "CederGroupHub",
                     "repo": "chgnet",
                     "stars": 414,
@@ -12497,7 +12603,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-11-28T00:42:16Z",
-                    "open_issues": 17,
+                    "open_issues": 19,
                     "owner": "MDIL-SNU",
                     "repo": "SevenNet",
                     "stars": 281,
@@ -12548,7 +12654,7 @@
                     "open_issues": 19,
                     "owner": "NVIDIA",
                     "repo": "nvalchemi-toolkit",
-                    "stars": 248,
+                    "stars": 250,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -12781,7 +12887,7 @@
                     "language": "Python",
                     "license": "MIT",
                     "last_commit": "2026-04-13T08:06:57Z",
-                    "open_issues": 12,
+                    "open_issues": 13,
                     "owner": "MolecularAI",
                     "repo": "aizynthfinder",
                     "stars": 924,
@@ -12878,7 +12984,7 @@
                     "id": 524145041,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T21:28:51Z",
+                    "last_commit": "2026-11-28T23:18:54Z",
                     "open_issues": 127,
                     "owner": "PyLabRobot",
                     "repo": "pylabrobot",
@@ -12902,7 +13008,7 @@
                     "id": 724233270,
                     "language": "Python",
                     "license": "Apache-2.0",
-                    "last_commit": "2026-11-27T17:21:42Z",
+                    "last_commit": "2026-11-28T19:54:53Z",
                     "open_issues": 61,
                     "owner": "emdgroup",
                     "repo": "baybe",
@@ -12978,7 +13084,7 @@
                     "open_issues": 116,
                     "owner": "rtqichen",
                     "repo": "torchdiffeq",
-                    "stars": 6501,
+                    "stars": 6502,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -12999,7 +13105,7 @@
                     "open_issues": 51,
                     "owner": "maziarraissi",
                     "repo": "PINNs",
-                    "stars": 6263,
+                    "stars": 6262,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -13020,7 +13126,7 @@
                     "open_issues": 20,
                     "owner": "jax-md",
                     "repo": "jax-md",
-                    "stars": 1476,
+                    "stars": 1477,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -13058,11 +13164,11 @@
                     "id": 767563789,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-11-27T23:41:11Z",
-                    "open_issues": 110,
+                    "last_commit": "2026-11-28T10:08:53Z",
+                    "open_issues": 112,
                     "owner": "google-deepmind",
                     "repo": "torax",
-                    "stars": 757,
+                    "stars": 756,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -13399,7 +13505,7 @@
                     "language": "Python",
                     "license": "BSD-3-Clause",
                     "last_commit": "2026-11-27T18:07:07Z",
-                    "open_issues": 1372,
+                    "open_issues": 1373,
                     "owner": "astropy",
                     "repo": "astropy",
                     "stars": 5438,
@@ -13589,7 +13695,7 @@
                     "open_issues": 82,
                     "owner": "google-deepmind",
                     "repo": "weathernext",
-                    "stars": 7763,
+                    "stars": 7764,
                     "topics": [
                       "weather",
                       "weather-forecast"
@@ -13613,7 +13719,7 @@
                     "open_issues": 82,
                     "owner": "google-deepmind",
                     "repo": "weathernext",
-                    "stars": 7763,
+                    "stars": 7764,
                     "topics": [
                       "weather",
                       "weather-forecast"
@@ -13633,11 +13739,11 @@
                     "id": 369428935,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T20:15:22Z",
-                    "open_issues": 224,
+                    "last_commit": "2026-11-29T02:50:14Z",
+                    "open_issues": 220,
                     "owner": "torchgeo",
                     "repo": "torchgeo",
-                    "stars": 4252,
+                    "stars": 4254,
                     "topics": [
                       "computer-vision",
                       "datasets",
@@ -13670,7 +13776,7 @@
                     "open_issues": 1,
                     "owner": "opengeos",
                     "repo": "segment-geospatial",
-                    "stars": 4217,
+                    "stars": 4219,
                     "topics": [
                       "artificial-intelligence",
                       "deep-learning",
@@ -13695,11 +13801,11 @@
                     "id": 677526746,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T03:48:15Z",
-                    "open_issues": 2,
+                    "last_commit": "2026-11-28T23:36:10Z",
+                    "open_issues": 0,
                     "owner": "opengeos",
                     "repo": "geoai",
-                    "stars": 3500,
+                    "stars": 3499,
                     "topics": [
                       "ai",
                       "data-science",
@@ -13754,7 +13860,7 @@
                     "open_issues": 63,
                     "owner": "NVIDIA",
                     "repo": "earth2studio",
-                    "stars": 1265,
+                    "stars": 1266,
                     "topics": [
                       "ai",
                       "climate-science",
@@ -13830,7 +13936,7 @@
                     "open_issues": 67,
                     "owner": "torchgeo",
                     "repo": "terratorch",
-                    "stars": 888,
+                    "stars": 889,
                     "topics": [
                       "ai4good",
                       "ai4science",
@@ -14029,7 +14135,7 @@
                     "open_issues": 0,
                     "owner": "YuanGao-YG",
                     "repo": "OneForecast",
-                    "stars": 216,
+                    "stars": 217,
                     "topics": []
                   },
                   "first_seen": "2026-09-19T04:25:13.721Z"
@@ -14094,7 +14200,7 @@
                     "open_issues": 166,
                     "owner": "ecmwf",
                     "repo": "anemoi-core",
-                    "stars": 178,
+                    "stars": 179,
                     "topics": [
                       "anemoi"
                     ]
@@ -14284,7 +14390,7 @@
                     "open_issues": 10,
                     "owner": "neuralhydrology",
                     "repo": "neuralhydrology",
-                    "stars": 597,
+                    "stars": 598,
                     "topics": []
                   },
                   "first_seen": "2026-09-24T04:31:48.609Z"
@@ -14339,7 +14445,7 @@
                     "open_issues": 43,
                     "owner": "smousavi05",
                     "repo": "EQTransformer",
-                    "stars": 420,
+                    "stars": 421,
                     "topics": [
                       "attention-mechanism",
                       "deep-learning",
@@ -14396,11 +14502,11 @@
                     "id": 369428935,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-27T20:15:22Z",
-                    "open_issues": 224,
+                    "last_commit": "2026-11-29T02:50:14Z",
+                    "open_issues": 220,
                     "owner": "torchgeo",
                     "repo": "torchgeo",
-                    "stars": 4252,
+                    "stars": 4254,
                     "topics": [
                       "computer-vision",
                       "datasets",
@@ -14454,7 +14560,7 @@
                     "open_issues": 6,
                     "owner": "ucam-eo",
                     "repo": "tessera",
-                    "stars": 813,
+                    "stars": 816,
                     "topics": [
                       "foundation-models",
                       "machine-learning",
@@ -14508,7 +14614,7 @@
                     "open_issues": 11,
                     "owner": "opengeos",
                     "repo": "GeoAgent",
-                    "stars": 566,
+                    "stars": 567,
                     "topics": [
                       "ai-agent",
                       "geospatial",
@@ -14557,7 +14663,7 @@
                     "open_issues": 19,
                     "owner": "IBM",
                     "repo": "terramind",
-                    "stars": 338,
+                    "stars": 339,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T11:11:20.681Z"
@@ -14786,7 +14892,7 @@
                     "open_issues": 25,
                     "owner": "birdnet-team",
                     "repo": "BirdNET-Analyzer",
-                    "stars": 1762,
+                    "stars": 1764,
                     "topics": [
                       "acoustic-monitoring",
                       "bioacoustics",
@@ -14813,7 +14919,7 @@
                     "open_issues": 1,
                     "owner": "microsoft",
                     "repo": "Biodiversity",
-                    "stars": 1091,
+                    "stars": 1092,
                     "topics": [
                       "ai-for-good",
                       "animal-detection",
@@ -14848,8 +14954,8 @@
                     "id": 124290023,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-26T19:59:25Z",
-                    "open_issues": 103,
+                    "last_commit": "2026-11-28T23:44:52Z",
+                    "open_issues": 101,
                     "owner": "weecology",
                     "repo": "DeepForest",
                     "stars": 792,
@@ -14978,7 +15084,7 @@
                     "open_issues": 58,
                     "owner": "camel-ai",
                     "repo": "oasis",
-                    "stars": 5471,
+                    "stars": 5474,
                     "topics": [
                       "agent-based-framework",
                       "agent-based-simulation",
@@ -15009,7 +15115,7 @@
                     "open_issues": 2,
                     "owner": "brycewang-stanford",
                     "repo": "Auto-Empirical-Research-Skills",
-                    "stars": 5183,
+                    "stars": 5193,
                     "topics": [
                       "academic-research",
                       "agent-skills",
@@ -15048,7 +15154,7 @@
                     "open_issues": 38,
                     "owner": "tsinghua-fib-lab",
                     "repo": "AgentSociety",
-                    "stars": 1422,
+                    "stars": 1424,
                     "topics": [
                       "agent",
                       "agent-based-modeling",
@@ -15076,8 +15182,8 @@
                     "id": 738290765,
                     "language": "Python",
                     "license": "MIT",
-                    "last_commit": "2026-11-28T01:44:42Z",
-                    "open_issues": 20,
+                    "last_commit": "2026-11-29T02:47:53Z",
+                    "open_issues": 54,
                     "owner": "expectedparrot",
                     "repo": "edsl",
                     "stars": 523,
@@ -15211,7 +15317,7 @@
                 "open_issues": 0,
                 "owner": "argonrobotics-ai",
                 "repo": "alloy",
-                "stars": 82,
+                "stars": 83,
                 "topics": [
                   "ai-agents",
                   "cloth-simulation",
@@ -15249,7 +15355,7 @@
                 "id": 1309449318,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-26T09:47:15Z",
+                "last_commit": "2026-11-29T02:12:16Z",
                 "open_issues": 1,
                 "owner": "haoming-luo",
                 "repo": "agentfem",
@@ -15325,11 +15431,11 @@
                 "id": 1199643986,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-28T00:26:05Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-29T06:15:49Z",
+                "open_issues": 13,
                 "owner": "datadrivenconstruction",
                 "repo": "OpenConstructionERP",
-                "stars": 1512,
+                "stars": 1517,
                 "topics": [
                   "ai",
                   "bim",
@@ -15406,7 +15512,7 @@
                 "open_issues": 4,
                 "owner": "aklofas",
                 "repo": "kicad-happy",
-                "stars": 1774,
+                "stars": 1781,
                 "topics": [
                   "ai-skills",
                   "bom-management",
@@ -15448,7 +15554,7 @@
                 "open_issues": 39,
                 "owner": "google-research",
                 "repo": "circuit_training",
-                "stars": 1757,
+                "stars": 1756,
                 "topics": []
               },
               "first_seen": "2026-10-22T04:26:55.661Z"
@@ -15482,7 +15588,7 @@
                 "open_issues": 248,
                 "owner": "google-research",
                 "repo": "timesfm",
-                "stars": 35764,
+                "stars": 35832,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -15503,7 +15609,7 @@
                 "open_issues": 32,
                 "owner": "PriorLabs",
                 "repo": "TabPFN",
-                "stars": 8547,
+                "stars": 8549,
                 "topics": [
                   "data-science",
                   "foundation-models",
@@ -15530,7 +15636,7 @@
                 "open_issues": 45,
                 "owner": "amazon-science",
                 "repo": "chronos-forecasting",
-                "stars": 6370,
+                "stars": 6375,
                 "topics": [
                   "artificial-intelligence",
                   "forecasting",
@@ -15562,10 +15668,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-20T17:31:40Z",
-                "open_issues": 49,
+                "open_issues": 51,
                 "owner": "google-research",
                 "repo": "tabfm",
-                "stars": 2860,
+                "stars": 2863,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -15607,7 +15713,7 @@
                 "open_issues": 49,
                 "owner": "SalesforceAIResearch",
                 "repo": "uni2ts",
-                "stars": 1634,
+                "stars": 1633,
                 "topics": [
                   "deep-learning",
                   "forecasting",
@@ -15810,7 +15916,7 @@
                 "open_issues": 115,
                 "owner": "Biohub",
                 "repo": "esm-archive",
-                "stars": 4175,
+                "stars": 4174,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -15831,7 +15937,7 @@
                 "open_issues": 16,
                 "owner": "Google-Health",
                 "repo": "medgemma",
-                "stars": 1653,
+                "stars": 1651,
                 "topics": []
               },
               "first_seen": "2026-09-12T04:22:06.514Z"
@@ -16126,7 +16232,7 @@
                 "open_issues": 26,
                 "owner": "PolymathicAI",
                 "repo": "the_well",
-                "stars": 4605,
+                "stars": 4608,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -16186,11 +16292,11 @@
                 "id": 154739597,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T19:04:14Z",
-                "open_issues": 2684,
+                "last_commit": "2026-11-28T20:37:00Z",
+                "open_issues": 2697,
                 "owner": "jax-ml",
                 "repo": "jax",
-                "stars": 36689,
+                "stars": 36693,
                 "topics": [
                   "jax"
                 ]
@@ -16216,11 +16322,11 @@
                 "id": 1309745037,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-23T09:23:01Z",
-                "open_issues": 97,
+                "last_commit": "2026-11-29T06:41:56Z",
+                "open_issues": 124,
                 "owner": "morluto",
                 "repo": "jacobian",
-                "stars": 377,
+                "stars": 380,
                 "topics": [
                   "ai-agents",
                   "automated-theorem-proving",
@@ -16265,11 +16371,11 @@
                 "id": 55262614,
                 "language": "Julia",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T07:17:55Z",
+                "last_commit": "2026-11-29T06:40:24Z",
                 "open_issues": 74,
                 "owner": "FluxML",
                 "repo": "Flux.jl",
-                "stars": 4756,
+                "stars": 4757,
                 "topics": [
                   "data-science",
                   "deep-learning",
@@ -16297,7 +16403,7 @@
                 "open_issues": 117,
                 "owner": "SciML",
                 "repo": "DifferentialEquations.jl",
-                "stars": 3187,
+                "stars": 3188,
                 "topics": [
                   "dae",
                   "dde",
@@ -16335,8 +16441,8 @@
                 "id": 123055424,
                 "language": "Julia",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T23:40:09Z",
-                "open_issues": 755,
+                "last_commit": "2026-11-28T14:30:41Z",
+                "open_issues": 758,
                 "owner": "SciML",
                 "repo": "ModelingToolkit.jl",
                 "stars": 1701,
@@ -16377,8 +16483,8 @@
                 "id": 84996091,
                 "language": "Julia",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T06:51:50Z",
-                "open_issues": 164,
+                "last_commit": "2026-11-28T19:01:29Z",
+                "open_issues": 166,
                 "owner": "SciML",
                 "repo": "NeuralPDE.jl",
                 "stars": 1241,
@@ -16415,7 +16521,7 @@
                 "language": "Julia",
                 "license": "MIT",
                 "last_commit": "2026-10-18T04:32:04Z",
-                "open_issues": 54,
+                "open_issues": 56,
                 "owner": "SciML",
                 "repo": "DiffEqFlux.jl",
                 "stars": 931,
@@ -16456,7 +16562,7 @@
                 "id": 261690722,
                 "language": "Julia",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:07:04Z",
+                "last_commit": "2026-11-28T22:03:19Z",
                 "open_issues": 151,
                 "owner": "SciML",
                 "repo": "Optimization.jl",
@@ -16492,7 +16598,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T01:46:37Z",
-                "open_issues": 7,
+                "open_issues": 8,
                 "owner": "PaddlePaddle",
                 "repo": "PaddleScience",
                 "stars": 456,
@@ -16520,8 +16626,8 @@
                 "id": 72398177,
                 "language": "Julia",
                 "license": "MIT",
-                "last_commit": "2026-11-28T06:04:43Z",
-                "open_issues": 78,
+                "last_commit": "2026-11-29T00:43:36Z",
+                "open_issues": 80,
                 "owner": "SciML",
                 "repo": "SciMLBenchmarks.jl",
                 "stars": 349,
@@ -16597,11 +16703,11 @@
                 "id": 712225112,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-27T00:51:00Z",
-                "open_issues": 159,
+                "last_commit": "2026-11-28T23:33:38Z",
+                "open_issues": 162,
                 "owner": "Genesis-Embodied-AI",
                 "repo": "genesis-world",
-                "stars": 30330,
+                "stars": 30333,
                 "topics": []
               },
               "first_seen": "2026-10-25T04:26:24.412Z"
@@ -16622,7 +16728,7 @@
                 "open_issues": 1416,
                 "owner": "pyg-team",
                 "repo": "pytorch_geometric",
-                "stars": 24158,
+                "stars": 24157,
                 "topics": [
                   "deep-learning",
                   "geometric-deep-learning",
@@ -16649,7 +16755,7 @@
                 "open_issues": 611,
                 "owner": "dmlc",
                 "repo": "dgl",
-                "stars": 14300,
+                "stars": 14301,
                 "topics": [
                   "deep-learning",
                   "graph-neural-networks"
@@ -16698,11 +16804,11 @@
                 "id": 83821669,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T01:18:42Z",
-                "open_issues": 1120,
+                "last_commit": "2026-11-29T00:40:39Z",
+                "open_issues": 1122,
                 "owner": "Qiskit",
                 "repo": "qiskit",
-                "stars": 8002,
+                "stars": 8003,
                 "topics": [
                   "c",
                   "python",
@@ -16729,11 +16835,11 @@
                 "id": 471527576,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T00:51:15Z",
-                "open_issues": 529,
+                "last_commit": "2026-11-28T20:23:38Z",
+                "open_issues": 530,
                 "owner": "NVIDIA",
                 "repo": "warp",
-                "stars": 7366,
+                "stars": 7370,
                 "topics": [
                   "cuda",
                   "differentiable-programming",
@@ -16759,10 +16865,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T22:20:25Z",
-                "open_issues": 503,
+                "open_issues": 505,
                 "owner": "newton-physics",
                 "repo": "newton",
-                "stars": 6007,
+                "stars": 6011,
                 "topics": [
                   "newton-physics",
                   "nvidia-warp",
@@ -16785,7 +16891,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T05:11:02Z",
-                "open_issues": 484,
+                "open_issues": 488,
                 "owner": "PennyLaneAI",
                 "repo": "pennylane",
                 "stars": 3541,
@@ -16825,7 +16931,7 @@
                 "language": "Python",
                 "license": "LGPL-3.0",
                 "last_commit": "2026-11-28T04:41:24Z",
-                "open_issues": 239,
+                "open_issues": 240,
                 "owner": "deepmodeling",
                 "repo": "deepmd-kit",
                 "stars": 2096,
@@ -16867,10 +16973,10 @@
                 "language": "C++",
                 "license": null,
                 "last_commit": "2026-11-25T23:56:17Z",
-                "open_issues": 391,
+                "open_issues": 393,
                 "owner": "openmm",
                 "repo": "openmm",
-                "stars": 2050,
+                "stars": 2053,
                 "topics": [
                   "molecular-dynamics",
                   "simulation"
@@ -17042,11 +17148,11 @@
                 "id": 97248567,
                 "language": "Cuda",
                 "license": null,
-                "last_commit": "2026-11-28T05:13:56Z",
-                "open_issues": 20,
+                "last_commit": "2026-11-29T06:04:39Z",
+                "open_issues": 22,
                 "owner": "brucefan1983",
                 "repo": "GPUMD",
-                "stars": 874,
+                "stars": 875,
                 "topics": [
                   "cuda",
                   "gpu",
@@ -17159,8 +17265,8 @@
                 "id": 942098617,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T00:38:47Z",
-                "open_issues": 26,
+                "last_commit": "2026-11-29T03:46:00Z",
+                "open_issues": 24,
                 "owner": "TorchSim",
                 "repo": "torch-sim",
                 "stars": 510,
@@ -17343,7 +17449,7 @@
                 "open_issues": 3,
                 "owner": "HKUST-KnowComp",
                 "repo": "Awesome-LLM-Scientific-Discovery",
-                "stars": 445,
+                "stars": 447,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -17389,7 +17495,7 @@
                 "open_issues": 3,
                 "owner": "du-nlp-lab",
                 "repo": "LLM4SR",
-                "stars": 134,
+                "stars": 135,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -17448,7 +17554,7 @@
                 "open_issues": 12,
                 "owner": "hyperai",
                 "repo": "awesome-ai4s",
-                "stars": 3411,
+                "stars": 3410,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -17466,10 +17572,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-08-13T09:28:38Z",
-                "open_issues": 12,
+                "open_issues": 13,
                 "owner": "InternScience",
                 "repo": "Awesome-Scientific-Skills",
-                "stars": 605,
+                "stars": 606,
                 "topics": [
                   "agent-skills",
                   "awesome-list",
@@ -17694,7 +17800,7 @@
                 "open_issues": 3,
                 "owner": "du-nlp-lab",
                 "repo": "LLM4SR",
-                "stars": 134,
+                "stars": 135,
                 "topics": []
               },
               "first_seen": "2026-08-28T11:11:20.681Z"
@@ -17741,7 +17847,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T07:31:10.123Z",
+    "last_updated": "2026-11-29T07:04:46.785Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome AI tools, libraries, papers, datasets, and frameworks that accelerate scientific discovery — from physics and chemistry to biology, materials, and beyond.",
@@ -17749,8 +17855,8 @@
       "id": 1069616483,
       "language": null,
       "license": "MIT",
-      "last_commit": "2026-11-27T08:32:40Z",
-      "open_issues": 3,
+      "last_commit": "2026-11-28T08:32:42Z",
+      "open_issues": 2,
       "owner": "ai4s-research",
       "repo": "awesome-ai-for-science",
       "stars": 2125,
@@ -17764,7 +17870,7 @@
         "scientific-ai"
       ]
     },
-    "original_repository_sha": "8cea9c983a0fdae3d67b5888a64135ad536428ff",
+    "original_repository_sha": "e7d9ec0a9e393a5b76dd7d164a00072153aae747",
     "enhanced_repository": "enhansome/enhansome-ai-for-science",
     "enhanced_repository_description": null,
     "title": "Awesome ai for science with stars"
